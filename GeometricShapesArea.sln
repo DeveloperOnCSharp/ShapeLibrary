@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeometricShapesArea", "GeometricShapesArea\GeometricShapesArea.csproj", "{A5ADE4BE-14BD-4950-B770-A3987B4853B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Example", "Example\Example.csproj", "{B12D78AF-0527-4155-962B-5479BDDCEEE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5ADE4BE-14BD-4950-B770-A3987B4853B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5ADE4BE-14BD-4950-B770-A3987B4853B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5ADE4BE-14BD-4950-B770-A3987B4853B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5ADE4BE-14BD-4950-B770-A3987B4853B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B12D78AF-0527-4155-962B-5479BDDCEEE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B12D78AF-0527-4155-962B-5479BDDCEEE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B12D78AF-0527-4155-962B-5479BDDCEEE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B12D78AF-0527-4155-962B-5479BDDCEEE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
